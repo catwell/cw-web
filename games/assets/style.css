@@ -1,0 +1,144 @@
+@font-face {
+  font-family: "PublicSans";
+  src: url("fonts/PublicSans-Regular.woff2") format("woff2"),
+       url("fonts/PublicSans-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "PublicSans";
+  src: url("fonts/PublicSans-Bold.woff2") format("woff2"),
+       url("fonts/PublicSans-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+}
+
+:root {
+  --back: #101838;
+  --text: #fbfbfb;
+  --green: #30e349;
+  --frame: #a2aac3;
+  --button: #2069b2;
+  --button-edge: #61b2fb;
+}
+
+html, body, h1, p {
+  margin: 0; padding: 0;
+}
+
+html {
+  font-size: 20px;
+}
+
+body {
+  font-family: "PublicSans", "Helvetica", sans-serif;
+  line-height: 1.5rem;
+  color: var(--text);
+  background-color: var(--back);
+}
+
+h1 {
+  color: var(--green);
+  font-size: min(3rem, 14vw);
+  line-height: 3rem;
+  letter-spacing: 0.15em;
+  margin-right: -0.15em;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 0.4em rgb(48 227 73 / 60%);
+}
+
+p {
+  margin-bottom: 1rem;
+  text-wrap: balance;
+}
+
+a {
+  text-decoration: none;
+  color: var(--green);
+}
+
+a:hover {
+  border-bottom: 1px dotted var(--green);
+}
+
+.container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 900px;
+  padding: 0 10px;
+  margin: auto;
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+  text-align: center;
+}
+
+.screenshots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin: 2rem 0;
+}
+
+.screenshots a {
+  max-width: 100%;
+  cursor: zoom-in;
+}
+
+.screenshots a:hover {
+  border: none;
+}
+
+.screenshots a:hover img {
+  border-color: var(--text);
+}
+
+.screenshots img {
+  display: block;
+  box-sizing: content-box;
+  width: 256px;
+  max-width: calc(100% - 4px);
+  height: auto;
+  border: 2px solid var(--frame);
+}
+
+a.button {
+  display: inline-block;
+  margin: 0.5rem 0;
+  padding: 0.8rem 3rem;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  color: var(--text);
+  background-color: var(--button);
+  border: 2px solid var(--button-edge);
+}
+
+a.button:hover {
+  border: 2px solid var(--text);
+  background-color: #2a7fd0;
+}
+
+a.button:active {
+  background-color: #185490;
+}
+
+dialog {
+  padding: 0;
+  max-width: calc(100% - 20px);
+  background-color: var(--back);
+  border: 2px solid var(--frame);
+}
+
+dialog::backdrop {
+  background-color: rgb(0 0 0 / 80%);
+}
+
+dialog img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 40px);
+  cursor: pointer;
+}
