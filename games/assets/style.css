@@ -21,6 +21,7 @@
   --frame: #a2aac3;
   --button: #2069b2;
   --button-edge: #61b2fb;
+  --panel: #29396b;
 }
 
 html, body, h1, p {
@@ -60,6 +61,37 @@ a {
 
 a:hover {
   border-bottom: 1px dotted var(--green);
+}
+
+html[lang="en"] [lang="fr"],
+html[lang="fr"] [lang="en"] {
+  display: none;
+}
+
+.langs {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.langs a {
+  padding: 0 0.7rem;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: var(--text);
+  background-color: var(--panel);
+}
+
+.langs a:hover {
+  border: none;
+  background-color: #34478a;
+}
+
+html[lang="en"] .langs a[href="#en"],
+html[lang="fr"] .langs a[href="#fr"] {
+  color: var(--back);
+  background-color: var(--green);
 }
 
 .container {
