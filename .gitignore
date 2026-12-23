@@ -1,3 +1,5 @@
 .lua/
 localua.sh
 separateconcerns/links.html
+cwinfo/site/reads/feed.atom
+cwinfo/site/reads/index.html

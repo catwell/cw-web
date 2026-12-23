@@ -108,3 +108,30 @@ ul {
 div.center {
   text-align: center;
 }
+
+blockquote {
+  margin: 0 0 1rem 0;
+  padding: 0.5rem 1rem;
+  border-left: 4px solid #cc0000;
+  background-color: #f5f5f5;
+}
+
+blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+.reads {
+  list-style: none;
+  padding-left: 0;
+}
+
+.reads li {
+  margin-bottom: 1.5rem;
+  overflow-wrap: break-word;
+}
+
+.reads .meta {
+  color: #666666;
+  font-size: 0.8rem;
+  margin-bottom: 0.3rem;
+}
