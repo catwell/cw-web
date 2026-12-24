@@ -135,3 +135,7 @@ blockquote > :last-child {
   font-size: 0.8rem;
   margin-bottom: 0.3rem;
 }
+
+.reads strong {
+  font-style: italic;
+}
