@@ -1,0 +1,6 @@
+# No more Thoughts & Links
+published 2026-12-24
+
+I have decided to stop publishing articles in my "Thoughts & Links" series. Instead, I have created a dedicated page [1] where I republish interesting things I read of watch online. It has an Atom feed so you can subscribe to it if you like.
+
+=> https://catwell.info/reads/ 1: https://catwell.info/reads/
